@@ -8,9 +8,9 @@ I am a second-year Master's student in Data Science and Engineering at National 
   Recognized for outstanding performance in competitive programming.
 
 ## 💻 Technical Focus
-- **Languages:** C++ (competitive programming), Python
+- **Languages:** C++ (competitive programming), Python, Vue
 - **Expertise:** Algorithms (including approximation algorithms), Data Structures, Data Science
-- **Interests:** Quantum networks, networking, physics experiment design, embedded systems
+- **Interests:** Quantum networks, networking, embedded systems
 
 ## 🚀 Featured Projects
 
@@ -22,11 +22,6 @@ This is my bachelor’s thesis project focusing on simulating and analyzing BBR 
 
 ### [Microprocessor Course Project – Demo Video](https://www.youtube.com/watch?v=rEnkRiYlOn0&t=17s)
 I developed an embedded systems project as part of my coursework, with a public demo.
-
-## 🏅 Competitive Programming
-- Active participant in programming contests
-- C++ and algorithms enthusiast
-- Committed to continuous problem-solving and skill improvement
 
 ## 🌐 Connect with Me
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?logo=linkedin&style=flat-square)](https://www.linkedin.com/in/baiyuchen1228/)
